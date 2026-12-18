@@ -58,6 +58,9 @@ struct FluidAudioModelServiceTests {
           try FileManager.default.createDirectory(
             at: staging.appending(path: name), withIntermediateDirectories: true)
           try Data([1]).write(to: staging.appending(path: name).appending(path: "coremldata.bin"))
+          // FluidAudio >= 0.18.5 also requires a program file in each compiled bundle.
+          try Data([1]).write(
+            to: staging.appending(path: name).appending(path: "model.espresso.net"))
         }
         try Data("{}".utf8).write(to: staging.appending(path: ModelNames.ASR.vocabularyFile))
       }
