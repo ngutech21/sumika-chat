@@ -38,7 +38,8 @@ let package = Package(
     .package(url: "https://github.com/modelcontextprotocol/swift-sdk.git", exact: "0.12.1"),
     .package(url: "https://github.com/scinfu/SwiftSoup.git", from: "2.13.5"),
     .package(url: "https://github.com/swiftlang/swift-syntax.git", from: "603.0.0"),
-    .package(url: "https://github.com/tree-sitter/swift-tree-sitter", exact: "0.25.0"),
+    // Upstream deleted the 0.25.0 tag; pin the same commit by revision.
+    .package(url: "https://github.com/tree-sitter/swift-tree-sitter", revision: "08ef81eb8620617b55b08868126707ad72bf754f"),
     .package(url: "https://github.com/tree-sitter/tree-sitter-bash", exact: "0.25.1"),
     .package(url: "https://github.com/tree-sitter/tree-sitter-css", exact: "0.25.0"),
     .package(url: "https://github.com/tree-sitter/tree-sitter-html", exact: "0.23.2"),
