@@ -35,7 +35,7 @@ let package = Package(
   ],
   dependencies: [
     .package(url: "https://github.com/ngutech21/anydoc-swift.git", exact: "0.2.3"),
-    .package(url: "https://github.com/modelcontextprotocol/swift-sdk.git", exact: "0.12.1"),
+    .package(url: "https://github.com/modelcontextprotocol/swift-sdk.git", exact: "1.0.0"),
     .package(url: "https://github.com/scinfu/SwiftSoup.git", from: "2.13.5"),
     .package(url: "https://github.com/swiftlang/swift-syntax.git", from: "603.0.0"),
     // Upstream deleted the 0.25.0 tag; pin the same commit by revision.
