@@ -1,5 +1,5 @@
 {
-  "originHash" : "24540502e6d00beda61d282456de768eeb018b9853547868f2fdb3ae8f4c55d5",
+  "originHash" : "0a8db97d6941ad232591e398d333d66669c9f8bc5a7c62102636f37d421923d7",
   "pins" : [
     {
       "identity" : "anydoc-swift",
@@ -168,8 +168,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/modelcontextprotocol/swift-sdk.git",
       "state" : {
-        "revision" : "a0ae212ebf6eab5f754c3129608bc5557637e605",
-        "version" : "0.12.1"
+        "revision" : "b91d1f08f156dafb5028e59f652b02a2ead029fa",
+        "version" : "1.0.0"
       }
     },
     {
