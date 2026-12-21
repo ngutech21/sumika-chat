@@ -1,5 +1,5 @@
 {
-  "originHash" : "24540502e6d00beda61d282456de768eeb018b9853547868f2fdb3ae8f4c55d5",
+  "originHash" : "3192b666714fab13f4cd6c85931b163025322e7c03fcb2e36f1dc6635f610ae1",
   "pins" : [
     {
       "identity" : "anydoc-swift",
@@ -123,8 +123,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/huggingface/swift-jinja.git",
       "state" : {
-        "revision" : "a091d6ae559ee97e904a0f3c2890b21949d0306f",
-        "version" : "3.0.0"
+        "revision" : "6221a38fbf4719ef1b5cfe406eedf38d035edfde",
+        "version" : "3.4.0"
       }
     },
     {
@@ -195,8 +195,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/aleroot/swift-tokenizers",
       "state" : {
-        "revision" : "eb23f362d6666cb79458a48f618e7f39f6b6453a",
-        "version" : "1.1.1"
+        "revision" : "f1239cf1fdf6030361938a5cd5a174df281ac298",
+        "version" : "1.2.0"
       }
     },
     {
